@@ -1,0 +1,13 @@
+[project]
+name = "umamusume-support-card-resource"
+version = "0.1.0"
+description = "Download support card on Biligame wiki"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "aiofiles>=25.1.0",
+    "beautifulsoup4>=4.14.3",
+    "httpx>=0.28.1",
+    "lxml>=6.0.2",
+    "tqdm>=4.67.1",
+]
